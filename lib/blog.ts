@@ -1322,7 +1322,7 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "e3-visa",
     title: "E-3 Visa 2026: The Complete Guide — Requirements, Fees, Cap, and the Green Card Path",
     excerpt:
-      "The complete E-3 visa guide for 2026: who qualifies, the 10,500 annual cap that has never been reached, the $315 consular fee and $1,615 I-129 total, the LCA and prevailing-wage rules, premium processing, unlimited 2-year renewals, E-3D spouse work rights, and the green-card path — all verified against USCIS, State Department, and Department of Labor sources.",
+      "The complete E-3 visa guide for 2026: who qualifies, the 10,500 annual cap that has never been reached, the $315 consular fee and $1,615 I-129 total, the LCA and prevailing-wage rules, premium processing, unlimited 2-year renewals, E-3D spouse work rights, and the green-card path �� all verified against USCIS, State Department, and Department of Labor sources.",
     datePublished: "2026-11-26T00:00:00+00:00",
     dateModified: "2026-11-26T00:00:00+00:00",
     readingMinutes: 45,
@@ -1377,6 +1377,68 @@ export const blogPosts: BlogPostMeta[] = [
         question: "Can I change employers on an E-3 visa?",
         answer:
           "Yes. Your new employer must obtain a certified Labor Condition Application for the position and file a new Form I-129 petition, and the petition must be approved before you are authorized to work for the new employer — there is no H-1B-style portability. Alternatively, you can leave the United States and apply for a new E-3 visa at a consulate with the new employer's LCA and support letter. Changing employers counts against the 10,500 cap again, though the cap has never been reached.",
+      },
+    ],
+  },
+  {
+    slug: "h1b-rfe-guide",
+    title: "H-1B RFE Guide 2026: How to Respond, Deadlines & Rates",
+    excerpt:
+      "Complete H-1B RFE guide: what a Request for Evidence means, the 8.5% RFE rate and 81.7% approval after an RFE, the 84-day deadline rules, the PA-2026-05 deny-without-RFE change, and a 6-step response process — verified against USCIS data and the regulation.",
+    datePublished: "2026-12-01T00:00:00+00:00",
+    dateModified: "2026-12-01T00:00:00+00:00",
+    readingMinutes: 29,
+    tags: ["H-1B RFE", "Guides", "USCIS"],
+    faqs: [
+      {
+        question: "What is an H-1B RFE?",
+        answer:
+          "A Request for Evidence is a written notice from USCIS saying the record does not yet show eligibility for the H-1B petition, and listing the additional evidence it wants to see. It must identify the requirement not met, explain why the evidence falls short, and give examples of evidence that could fill the gap. It is not a denial.",
+      },
+      {
+        question: "Does an RFE mean my H-1B will be denied?",
+        answer:
+          "No. In the first three quarters of fiscal year 2026, 81.7% of H-1B petitions that drew an RFE were approved. But the odds are worse than without an RFE — petitions with no RFE were approved about 98.5% of the time — and 52.3% of H-1B denials in fiscal year 2026 so far followed an RFE.",
+      },
+      {
+        question: "How long do I have to respond to an H-1B RFE?",
+        answer:
+          "The deadline printed on the RFE controls, up to a legal maximum of 12 weeks (84 days). Mailed RFEs get 3 extra days. No extensions are possible. Since August 2026, some RFEs have carried response windows of about 30 days instead of 84, so read your own notice — do not assume the maximum applies.",
+      },
+      {
+        question: "What is the H-1B RFE rate in 2026?",
+        answer:
+          "8.5% of H-1B petitions decided in the first three quarters of fiscal year 2026 (October 1, 2025 – June 30, 2026) drew an RFE — 23,554 of 278,650 completions. The rate was 8.5% in fiscal year 2025 and 8.2% in fiscal year 2024, far below the fiscal year 2019 peak of 40.1%.",
+      },
+      {
+        question: "Can USCIS deny my petition without issuing an RFE?",
+        answer:
+          "Yes. Since August 5, 2026 (Policy Alert PA-2026-05), USCIS may deny a benefit request without first issuing an RFE or a Notice of Intent to Deny when the record does not establish eligibility. The policy applies to all benefit requests, including Form I-129, and to cases already pending on August 5, 2026.",
+      },
+      {
+        question: "Can I work while an RFE is pending?",
+        answer:
+          "An RFE does not itself stop work authorization. If your extension was timely filed, you may continue working for up to 240 days while it is pending under 8 CFR 274a.12(b)(20). If you are working on AC21 portability for a new employer, that authorization continues.",
+      },
+      {
+        question: "Can I travel while an RFE is pending?",
+        answer:
+          "It is risky. Leaving the United States while an extension of stay is pending generally abandons the extension-of-stay request, and a pending RFE does not pause that. Avoid international travel while an extension is pending if you can, and never travel on a pending RFE response without your attorney's advice.",
+      },
+      {
+        question: "What happens if I miss the RFE deadline?",
+        answer:
+          "The petition may be summarily denied as abandoned, denied based on the record, or denied for both reasons. There are no extensions — the regulation states that additional time 'may not be granted.' A denial for abandonment cannot be appealed, though a motion to reopen is possible.",
+      },
+      {
+        question: "How much does responding to an RFE cost?",
+        answer:
+          "USCIS charges no fee for the RFE response itself. The costs are the attorney's fees for preparing the response and the cost of evidence such as credential evaluations and expert opinion letters, which vary by case. Premium processing ($2,965) is optional: it buys a 15-business-day adjudicative action after the response, not an approval.",
+      },
+      {
+        question: "What is the difference between an RFE and a NOID?",
+        answer:
+          "An RFE says the record is incomplete and gives you up to 12 weeks to complete it. A Notice of Intent to Deny says USCIS intends to deny the petition unless you persuade it otherwise, and gives you a maximum of 30 days.",
       },
     ],
   },
