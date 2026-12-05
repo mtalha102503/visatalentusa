@@ -1442,6 +1442,59 @@ export const blogPosts: BlogPostMeta[] = [
       },
     ],
   },
+  {
+    slug: "dol-oig-h1b-perm-audit",
+    title: "DOL OIG H-1B and PERM Audit 2026: What the Nationwide Audit Means for Employers and Workers",
+    excerpt:
+      "On December 4, 2026, the Labor Department's Inspector General announced a nationwide audit of the H-1B and PERM programs. The audit asks whether U.S. workers could fairly compete for PERM jobs certified for H-1B holders — but the memo behind it is far more cautious than the press release. Full timeline, the eight suspended employers, the Cloudera and Instacart settlements, and what employers and workers should do now.",
+    datePublished: "2026-12-05T00:00:00+00:00",
+    dateModified: "2026-12-05T00:00:00+00:00",
+    readingMinutes: 30,
+    tags: ["H-1B", "PERM", "Policy News"],
+    faqs: [
+      {
+        question: "What is the DOL OIG H-1B and PERM audit?",
+        answer:
+          "An evaluation opened December 2, 2026, by the Labor Department's Office of Inspector General of the H-1B and Permanent Labor Certification programs. It asks whether U.S. workers could fairly compete for PERM job vacancies the department certified for foreign workers holding H-1B visas. It was announced publicly on December 4, 2026.",
+      },
+      {
+        question: "Does the audit change any H-1B or PERM rule?",
+        answer:
+          "No. No regulation was amended on December 2 or December 4, 2026. The PERM overhaul is a separate proposal published November 17, 2026 (91 FR 73916), with comments due January 19, 2027. It is not in effect.",
+      },
+      {
+        question: "Which companies are being audited?",
+        answer:
+          "None were named in the audit documents. The eight employers suspended from PERM on October 8, 2026 — Microsoft, Adobe, Cognizant, Infosys, Tata Consultancy Services, Wipro, HCL, and Capgemini — were named in a separate action, not in the audit. The audit evaluates the program; the investigation track is what examines companies.",
+      },
+      {
+        question: "Does the audit affect my H-1B status or my PERM case?",
+        answer:
+          "Not by itself. The audit does not cancel visas, revoke approved petitions, or pause PERM for employers that were not named on October 8. If your PERM is with one of the eight suspended firms, that suspension — not the audit — is what pauses your case, and you should speak to an immigration attorney.",
+      },
+      {
+        question: "What did the Inspector General find in Texas?",
+        answer:
+          "In August 2026, OIG field checks in Dallas found a multi-story building housing businesses 'linked to more than 500 approved H-1B applications' where many offices showed 'clear signs of inactivity: doors locked, lights off.' The release named no company and called no filing fraudulent. As the Inspector General told Fox News's The Ingraham Angle on December 4, an Irving building of about 36 offices accounted for 498 approved H-1B applications and he called the filings 'completely fraudulent.' The two figures are different statements from different dates and should not be merged.",
+      },
+      {
+        question: "What is the difference between the audit and the investigation?",
+        answer:
+          "Auditors test how a program works and publish a report with recommendations. Investigators build cases — subpoenas, search warrants, referrals for prosecution. The OIG is running both tracks at once: the H-1B/PERM fraud investigation opened in July 2026, and the evaluation opened December 2, 2026. Only the investigation track can produce charges against a company.",
+      },
+      {
+        question: "What is the difference between a suspension and a debarment?",
+        answer:
+          "A suspension is a temporary hold on processing PERM applications involving a named employer — initially up to 180 days under 20 CFR 656.31(b) — while an investigation runs. It is not a finding of fraud and not a denial. A debarment is a formal exclusion from the PERM program for up to 3 years under 20 CFR 656.31(f), or a negotiated agreement not to file PERM applications for a set period, as with Cloudera's two-year bar under its October 13 settlement (announced October 16).",
+      },
+      {
+        question: "When will the audit report come out?",
+        answer:
+          "No date has been announced. OIG posts final reports publicly along with the agency's response to its recommendations. Watch the OIG's audit-projects page and this guide, which will be updated when the report lands.",
+      },
+    ],
+  },
+
 ];
 
 export function getBlogPost(slug: string): BlogPostMeta | undefined {
